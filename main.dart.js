@@ -8798,7 +8798,7 @@ if(a9==null){A:{if("Bambu A1"===b0){s="03919d561811938"
 break A}if("Bambu A2L"===b0){s="26a19a01b651501512"
 break A}s=a7
 break A}a9=s}if(a9==null)return A.b([],t.Xj)
-s="^sensor\\.[a-z0-9]+_"+a9
+s="^sensor\\.[a-z0-9_]+_"+a9
 r=A.bx(s+"_ams_(\\d+)_tray_([1-4])$",!0,!1)
 q=A.bx(s+"_externalspool_external_spool$",!0,!1)
 p=A.b([],t.Xj)
