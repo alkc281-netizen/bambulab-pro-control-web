@@ -58803,8 +58803,8 @@ $0(){return A.Y(A.ai("\u041f\u0440\u0438\u043d\u0442\u0435\u0440 \u043d\u0435 \u
 $S:268}
 A.Yi.prototype={
 dR(a){return this.acj(a)},
-acj(a4){var s=0,r=A.x(t.kj),q,p=this,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3
-var $async$dR=A.y(function(a5,a6){if(a5===1)return A.u(a6,r)
+acj(a5){var s=0,r=A.x(t.kj),q,p=this,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4
+var $async$dR=A.y(function(a6,a7){if(a6===1)return A.u(a7,r)
 for(;;)switch(s){case 0:if(p.c)throw A.f(B.an)
 o=p.a
 if(!o.ghb())A.Y(B.an)
@@ -58812,15 +58812,15 @@ n=o.a
 s=3
 return A.n(n.BK(o),$async$dR)
 case 3:if(!o.ghb())A.Y(B.an)
-m=a4.b
+m=a5.b
 if(m.gq3()!==A.bD(n.a,0,null).gq3())throw A.f(A.ai("\u0412\u043d\u0435\u0448\u043d\u0438\u0439 \u0437\u0430\u043f\u0440\u043e\u0441 \u0437\u0430\u043f\u0440\u0435\u0449\u0451\u043d."))
 l=t.N
 k=A.ee(m.ghV(),l,l)
-a4.US()
+a5.US()
 j=t.Cm
 s=4
-return A.n(new A.ru(A.aWb(a4.y,j)).J_(),$async$dR)
-case 4:i=a6
+return A.n(new A.ru(A.aWb(a5.y,j)).J_(),$async$dR)
+case 4:i=a7
 h=i.length===0?null:B.B.cO(B.I.bF(i),null)
 g=m.gwn()
 if(g.length>=3&&g[0]==="rest"&&g[1]==="v1"){f=g[2]
@@ -58843,40 +58843,41 @@ if(k.az("workshop_id")&&k.h(0,"workshop_id")!=="eq."+o.c.a)throw A.f(B.an)
 c=o.c
 a=c.a
 k.m(0,"workshop_id","eq."+a)
-d=f==="print_journal"&&a4.a==="GET"?m.SZ("/rest/v1/ws_visible_journal"):m
+d=f==="print_journal"&&a5.a==="GET"?m.SZ("/rest/v1/ws_visible_journal"):m
 if(f==="incoming_print_logs"&&!k.az("id"))k.m(0,"workshop_anchor_at","gte.2026-06-09T21:00:00Z")
-a0=a4.a
+a0=a5.a
 if(a0!=="GET"&&a0!=="HEAD"){c=c.c
 if(!(c==="owner"||c==="manager"))throw A.f(A.ai(u.v))
 if(!t.f.b(h))throw A.f(A.ai("\u041d\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043d\u044b\u0439 \u0444\u043e\u0440\u043c\u0430\u0442 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f."))
-h=A.ee(h,l,t.z)
-h.m(0,"workshop_id",a)
-if(a0==="POST"&&A.cp(["printer_card_layouts","printer_maintenance_plans","printer_maintenance_events"],l).n(0,f)){h.m(0,"printer_period_id",o.aLU(A.aN(h.h(0,"printer_id"))).c)
-f=h.h(0,"occurred_at")
-h.m(0,"workshop_anchor_at",f==null?new A.bB(Date.now(),0,!1).J2().wI():f)}}d=d.dI(k)}}else{if(!B.c.bp(m.gea(),u.F)||a4.a!=="GET")throw A.f(A.ai("\u041d\u0435\u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u043c\u044b\u0439 \u043f\u0443\u0442\u044c \u0437\u0430\u043f\u0440\u043e\u0441\u0430."))
-d=m}if(d.gea()==="/rest/v1/printer_maintenance_plans"&&a4.a==="POST"){f=t.z
+a1=A.ee(h,l,t.z)
+if(f==="spools"&&a0==="PATCH"){if(a1.az("workshop_id")&&!J.c(a1.h(0,"workshop_id"),a))throw A.f(B.an)
+a1.H(0,"workshop_id")}else a1.m(0,"workshop_id",a)
+if(a0==="POST"&&A.cp(["printer_card_layouts","printer_maintenance_plans","printer_maintenance_events"],l).n(0,f)){a1.m(0,"printer_period_id",o.aLU(A.aN(a1.h(0,"printer_id"))).c)
+f=a1.h(0,"occurred_at")
+a1.m(0,"workshop_anchor_at",f==null?new A.bB(Date.now(),0,!1).J2().wI():f)}h=a1}d=d.dI(k)}}else{if(!B.c.bp(m.gea(),u.F)||a5.a!=="GET")throw A.f(A.ai("\u041d\u0435\u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u043c\u044b\u0439 \u043f\u0443\u0442\u044c \u0437\u0430\u043f\u0440\u043e\u0441\u0430."))
+d=m}if(d.gea()==="/rest/v1/printer_maintenance_plans"&&a5.a==="POST"){f=t.z
 d=d.aam("/rest/v1/rpc/ws5_save_maintenance_plan",A.p(l,f))
 h=A.X(["p_workshop_id",o.c.a,"p_values",h],l,f)}if(!o.ghb())A.Y(B.an)
-a1=A.b1H(a4.a,d)
-l=a1.r
-l.M(0,a4.r)
+a2=A.b1H(a5.a,d)
+l=a2.r
+l.M(0,a5.r)
 l.H(0,"content-length")
 if(!o.ghb())A.Y(B.an)
 l.m(0,"Authorization","Bearer "+A.i(n.c.$0()))
 l.m(0,"apikey",n.b)
-if(h!=null)a1.sG_(B.B.fi(h,null))
+if(h!=null)a2.sG_(B.B.fi(h,null))
 s=5
-return A.n(p.b.dR(a1),$async$dR)
-case 5:a2=a6
+return A.n(p.b.dR(a2),$async$dR)
+case 5:a3=a7
 s=6
-return A.n(a2.w.J_(),$async$dR)
-case 6:a3=a6
+return A.n(a3.w.J_(),$async$dR)
+case 6:a4=a7
 if(!o.ghb())A.Y(B.an)
 if(p.c)throw A.f(B.an)
 s=7
 return A.n(n.BK(o),$async$dR)
 case 7:if(!o.ghb())A.Y(B.an)
-q=A.bfH(A.aWb(a3,j),a2.b,null,a2.e,!1,!0,a2.c,a1)
+q=A.bfH(A.aWb(a4,j),a3.b,null,a3.e,!1,!0,a3.c,a2)
 s=1
 break
 case 1:return A.v(q,r)}})
